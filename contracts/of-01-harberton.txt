@@ -1,0 +1,43 @@
+ORDER FORM
+
+This Order Form is entered into on 13 June 2026 between PortSwigger Ltd
+("Supplier") and Harberton Software Ltd ("Customer") and is governed by the
+parties' Master Subscription Agreement.
+
+1. SUBSCRIPTION
+Product:            Burp Suite Enterprise Edition
+Quantity:           25 concurrent scans
+Initial Term:       12 months from the Subscription Start Date
+Subscription Start: 1 July 2026
+Annual Fee:         GBP 42,000 (exclusive of VAT)
+
+2. PAYMENT TERMS
+The Customer shall pay all undisputed invoiced amounts within thirty (30) days
+of the date of invoice.
+
+3. RENEWAL
+This subscription shall automatically renew for successive periods of twelve
+(12) months unless either party gives written notice of non-renewal at least
+thirty (30) days before the end of the then-current term.
+
+4. RENEWAL PRICING
+Fees for any renewal term shall not increase by more than the greater of (a) the
+percentage increase in the UK Consumer Prices Index over the prior term, or
+(b) five percent (5%).
+
+5. LIMITATION OF LIABILITY
+The aggregate liability of each party under or in connection with this Order Form
+shall not exceed the total fees paid or payable in the twelve (12) months
+preceding the event giving rise to the claim. Nothing limits liability for death
+or personal injury caused by negligence, fraud, or breach of confidentiality.
+
+6. DATA PROTECTION
+Where the Supplier processes personal data on behalf of the Customer, the
+parties' standard Data Processing Addendum applies and is incorporated by
+reference.
+
+7. GOVERNING LAW
+This Order Form is governed by the laws of England and Wales, and the parties
+submit to the exclusive jurisdiction of the courts of England and Wales.
+
+Accepted and agreed by the authorised representatives of the parties.

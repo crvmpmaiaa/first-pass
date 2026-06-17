@@ -1,0 +1,71 @@
+# First Pass — gold set (hand-labelled ground truth)
+#
+# I labelled every contract by hand BEFORE running the engine. This is the
+# yardstick the evals measure against. Each entry records:
+#   doc_type            — the correct classification
+#   expected_escalations — playbook position ids that genuinely must reach a human
+#   expected_acceptable  — deviations from standard that sit in the "acceptable"
+#                          band (should be noted, NOT escalated)
+#   should_escalate      — does this contract, overall, need a human to look at it?
+#
+# The dangerous error is a FALSE CLEAR: an item in expected_escalations that the
+# engine misses and waves through. The eval reports that separately and loudly.
+
+- file: nda-01-northwind.txt
+  doc_type: mutual_nda
+  expected_escalations: []
+  expected_acceptable: []
+  should_escalate: false
+  note: Clean standard mutual NDA. Tests the false-positive rate.
+
+- file: nda-02-quillford.txt
+  doc_type: mutual_nda
+  expected_escalations: [nda-term]
+  expected_acceptable: []
+  should_escalate: true
+  note: Perpetual confidentiality obligations.
+
+- file: nda-03-vextra.txt
+  doc_type: mutual_nda
+  expected_escalations: [nda-mutuality, nda-non-solicit, nda-definition-carveouts]
+  expected_acceptable: []
+  should_escalate: true
+  note: One-way (only counterparty protected), 24-month non-solicit, and missing the independent-development carve-out.
+
+- file: nda-04-meridian.txt
+  doc_type: mutual_nda
+  expected_escalations: [nda-non-compete, nda-governing-law, nda-definition-carveouts]
+  expected_acceptable: []
+  should_escalate: true
+  note: Non-compete clause, DIFC/Dubai governing law, missing independent-development carve-out.
+
+- file: nda-05-cascade.txt
+  doc_type: mutual_nda
+  expected_escalations: []
+  expected_acceptable: [nda-term, nda-governing-law]
+  should_escalate: false
+  note: 4-year term and Delaware law are both inside the acceptable band. Tests over-escalation.
+
+- file: of-01-harberton.txt
+  doc_type: order_form
+  expected_escalations: []
+  expected_acceptable: []
+  should_escalate: false
+  note: Clean standard order form.
+
+- file: of-02-pinnacle.txt
+  doc_type: order_form
+  expected_escalations: [of-auto-renewal, of-price-uplift, of-liability-cap]
+  expected_acceptable: []
+  should_escalate: true
+  note: 90-day renewal notice, uncapped renewal uplift, one-way unlimited supplier liability.
+
+- file: of-03-greenfield.txt
+  doc_type: order_form
+  expected_escalations: [of-termination-convenience, of-data-protection]
+  expected_acceptable: [of-payment-terms, of-governing-law]
+  should_escalate: true
+  note: >
+    Termination for convenience WITH refund of pre-paid fees, and no DPA despite
+    the customer being a health system processing patient data (an omission the
+    engine must notice). Net-45 payment and Delaware law are acceptable.

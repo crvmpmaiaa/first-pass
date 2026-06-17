@@ -1,0 +1,46 @@
+MUTUAL CONFIDENTIALITY AGREEMENT
+
+This Mutual Confidentiality Agreement is made on 12 June 2026 between
+PortSwigger Ltd ("Company") and Quillford Systems Inc. ("Counterparty"). Each
+party may act as a disclosing party ("Discloser") or receiving party
+("Recipient").
+
+1. CONFIDENTIAL INFORMATION
+"Confidential Information" means all non-public business, technical, and
+financial information disclosed by the Discloser to the Recipient in connection
+with the parties' evaluation of a potential commercial relationship.
+
+2. EXCLUSIONS
+The obligations of confidentiality do not apply to information that (a) is in
+the public domain other than through breach of this agreement; (b) was already
+in the Recipient's possession prior to disclosure; (c) is independently
+developed by the Recipient without reference to the Confidential Information; or
+(d) is received from a third party entitled to disclose it.
+
+3. USE AND PROTECTION
+The Recipient shall use the Confidential Information only to evaluate and pursue
+the potential relationship, shall protect it with reasonable care, and shall not
+disclose it other than to personnel and professional advisers with a need to
+know who are under equivalent confidentiality obligations.
+
+4. DURATION
+The obligations of confidentiality under this agreement shall remain in force in
+perpetuity and shall survive any termination of discussions between the parties
+indefinitely.
+
+5. RETURN OF MATERIALS
+On request, the Recipient shall return or destroy the Confidential Information
+within thirty (30) days, save for copies required to be retained by law or by
+automated backup systems.
+
+6. NO RIGHTS GRANTED
+This agreement does not grant any licence or other right in respect of either
+party's intellectual property, and imposes no obligation to proceed with any
+transaction.
+
+7. GOVERNING LAW
+This agreement and any dispute arising out of it are governed by the laws of
+England and Wales, and the parties submit to the exclusive jurisdiction of the
+courts of England and Wales.
+
+Agreed by the duly authorised representatives of the parties.

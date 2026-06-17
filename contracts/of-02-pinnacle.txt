@@ -1,0 +1,41 @@
+ORDER FORM AND SPECIAL TERMS
+
+This Order Form is entered into on 8 June 2026 between PortSwigger Ltd
+("Supplier") and Pinnacle Retail Group plc ("Customer"). The special terms below
+prevail over the parties' Master Subscription Agreement to the extent of any
+conflict.
+
+1. SUBSCRIPTION
+Product:            Burp Suite Enterprise Edition
+Quantity:           120 concurrent scans
+Initial Term:       12 months from 1 August 2026
+Annual Fee:         GBP 180,000 (exclusive of VAT)
+
+2. PAYMENT TERMS
+The Customer shall pay undisputed invoiced amounts within thirty (30) days of
+the date of invoice.
+
+3. RENEWAL
+This subscription shall automatically renew for successive 12-month periods
+unless the Customer gives written notice of non-renewal at least ninety (90)
+days before the end of the then-current term.
+
+4. RENEWAL PRICING
+The Supplier may adjust the fees for any renewal term to reflect its then-current
+list prices. The Customer acknowledges that renewal fees are not subject to any
+cap.
+
+5. LIMITATION OF LIABILITY
+The Supplier's liability under or in connection with this Order Form shall be
+unlimited in respect of any loss or damage suffered by the Customer arising from
+the Supplier's provision of the services.
+
+6. DATA PROTECTION
+The parties' standard Data Processing Addendum applies where the Supplier
+processes personal data on behalf of the Customer.
+
+7. GOVERNING LAW
+This Order Form is governed by the laws of England and Wales, and the parties
+submit to the exclusive jurisdiction of the courts of England and Wales.
+
+Accepted and agreed by the authorised representatives of the parties.

@@ -1,0 +1,3 @@
+anthropic>=0.109
+pyyaml>=6
+pydantic>=2

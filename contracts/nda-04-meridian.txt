@@ -1,0 +1,42 @@
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+This Mutual Non-Disclosure Agreement (this "Agreement") is made on 11 June 2026
+between PortSwigger Ltd ("PortSwigger") and Meridian Defence Technologies FZ-LLC
+("Meridian"). Each party may disclose ("Disclosing Party") or receive
+("Receiving Party") Confidential Information.
+
+1. CONFIDENTIAL INFORMATION
+"Confidential Information" means all non-public information disclosed by either
+party to the other in connection with a potential technology collaboration.
+
+2. EXCLUSIONS
+Confidential Information does not include information that (a) is publicly
+available without breach of this Agreement, or (b) was already known to the
+Receiving Party at the time of disclosure.
+
+3. OBLIGATIONS
+Each Receiving Party shall keep the Confidential Information confidential, use it
+only for the potential collaboration, and disclose it only to personnel with a
+need to know who are bound by equivalent obligations.
+
+4. RESTRICTION ON COMPETING ACTIVITIES
+For the term of this Agreement and for twelve (12) months thereafter, each party
+agrees that it shall not develop, market, or sell any product or service that
+competes with the products or services of the other party in the field of the
+potential collaboration.
+
+5. TERM
+The confidentiality obligations under this Agreement shall continue for three
+(3) years from the date of disclosure.
+
+6. RETURN OR DESTRUCTION
+On termination or written request, the Receiving Party shall within thirty (30)
+days return or destroy the Confidential Information, save for copies required by
+law or held in routine backups.
+
+7. GOVERNING LAW AND JURISDICTION
+This Agreement shall be governed by and construed in accordance with the laws of
+the Emirate of Dubai, and the parties irrevocably submit to the exclusive
+jurisdiction of the courts of the Dubai International Financial Centre.
+
+Executed by the authorised representatives of the parties.

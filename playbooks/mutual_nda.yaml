@@ -1,0 +1,163 @@
+# First Pass — playbook: Mutual Non-Disclosure Agreement
+#
+# This is the company's negotiating position, written down. The engine compares
+# every clause it finds against these positions and decides: standard,
+# acceptable deviation, or escalate-to-human.
+#
+# Each position has four bands:
+#   standard      — what we'd ideally see. No action needed.
+#   acceptable    — deviations we've agreed before and will accept without a lawyer.
+#   escalate      — deviations that must go to a human, with the reason why.
+#   standard_redline — the edit we'd normally propose to pull an unacceptable
+#                      clause back toward standard. Drawn from edits we've made before.
+#
+# Keep this file in plain English. A lawyer should be able to read and edit it
+# without touching any code.
+
+contract_type: mutual_nda
+display_name: Mutual Non-Disclosure Agreement
+version: "2026-06"
+owner: Legal
+
+positions:
+  - id: nda-mutuality
+    title: Mutuality
+    standard: >
+      Obligations apply equally to both parties (mutual NDA). Both sides are
+      "Disclosing Party" and "Receiving Party".
+    acceptable: >
+      Drafting that is one-directional in places but functionally reciprocal,
+      provided both parties' confidential information is actually protected.
+    escalate: >
+      Genuinely one-way agreements where only the counterparty's information is
+      protected and ours is not. We do not sign one-way NDAs as the unprotected side.
+    standard_redline: >
+      Amend defined terms so that "Disclosing Party" and "Receiving Party" each
+      mean "either party as the context requires", and confirm all obligations
+      run in both directions.
+
+  - id: nda-definition-carveouts
+    title: Definition of Confidential Information — carve-outs
+    standard: >
+      Confidential Information excludes information that is (a) already public
+      through no fault of the receiver, (b) already lawfully known to the
+      receiver, (c) independently developed without use of the disclosed
+      information, and (d) lawfully received from a third party without breach.
+    acceptable: >
+      Any subset that still includes the public-domain and independent-development
+      carve-outs. Minor wording differences are fine.
+    escalate: >
+      Missing the independent-development carve-out, or no carve-outs at all
+      (everything received is confidential forever). This exposes our own R&D.
+    standard_redline: >
+      Add the four standard exclusions, in particular: "information that the
+      Receiving Party develops independently without reference to the Disclosing
+      Party's Confidential Information."
+
+  - id: nda-term
+    title: Duration of confidentiality obligations
+    standard: >
+      Confidentiality obligations last 3 years from disclosure (or from
+      termination).
+    acceptable: >
+      Any fixed term between 2 and 5 years.
+    escalate: >
+      Perpetual / indefinite confidentiality obligations, or any term longer
+      than 5 years. Perpetual obligations are an unbounded operational burden.
+    standard_redline: >
+      Replace the perpetual/indefinite term with: "for a period of three (3)
+      years from the date of disclosure." (Carve-out: trade secrets may remain
+      confidential for as long as they qualify as trade secrets — that wording
+      is acceptable.)
+
+  - id: nda-governing-law
+    title: Governing law and jurisdiction
+    standard: >
+      Governed by the laws of England and Wales, courts of England and Wales
+      have exclusive jurisdiction.
+    acceptable: >
+      Laws of Scotland, Northern Ireland, Ireland, or a US state (most commonly
+      Delaware or New York) — these are jurisdictions we have accepted before.
+    escalate: >
+      Any jurisdiction outside the above list (e.g. a non-English-speaking
+      jurisdiction, or one with which we have no prior comfort), or an arbitration
+      seat we have not used before.
+    standard_redline: >
+      Change governing law and jurisdiction to England and Wales. If the
+      counterparty insists on their home jurisdiction, flag for a human — do not
+      auto-accept.
+
+  - id: nda-non-solicit
+    title: Non-solicitation of employees
+    standard: >
+      No non-solicitation clause in an NDA. An NDA should protect information,
+      not restrict hiring.
+    acceptable: >
+      A narrow, mutual non-solicit of no more than 12 months that is limited to
+      employees who were directly involved in the disclosure, and that excludes
+      general advertising / job-board responses.
+    escalate: >
+      Any non-solicit longer than 12 months, one-way against us, or covering all
+      employees rather than those involved. Restrictive covenants belong in their
+      own negotiated agreement, not buried in an NDA.
+    standard_redline: >
+      Delete the non-solicitation clause. If the counterparty insists, narrow it
+      to 12 months, mutual, limited to directly-involved personnel, with a
+      general-advertising carve-out — and flag for a human.
+
+  - id: nda-non-compete
+    title: Non-compete / restriction on use
+    standard: >
+      No non-compete or restriction on our freedom to develop competing products,
+      beyond the duty not to misuse the counterparty's Confidential Information.
+    acceptable: >
+      None. Any clause restricting our ability to build or sell products is out
+      of scope for an NDA.
+    escalate: >
+      Any clause that limits our ability to develop, market, or sell products or
+      services, or that grants the counterparty rights over our independently
+      developed IP. This is a red line for a security-tooling business.
+    standard_redline: >
+      Delete the non-compete / use-restriction clause entirely. Confirm the
+      "no licence, residual rights" position: the NDA grants no IP rights and
+      does not restrict independent development.
+
+  - id: nda-liability
+    title: Liability and indemnities
+    standard: >
+      NDA is silent on liability caps, or contains a mutual exclusion of indirect
+      and consequential loss. No indemnities.
+    acceptable: >
+      A mutual cap on liability, or a mutual indemnity limited to breach of
+      confidentiality.
+    escalate: >
+      Any uncapped indemnity, any one-way indemnity against us, or liquidated
+      damages / fixed penalties for breach. Uncapped financial exposure must be
+      seen by a human.
+    standard_redline: >
+      Remove the uncapped or one-way indemnity. If an indemnity is required, make
+      it mutual and limited to losses arising from breach of the confidentiality
+      obligations.
+    reference: >
+      Any liability wording must still leave the death / personal-injury carve-out
+      intact: under the Unfair Contract Terms Act 1977, s.2(1), liability for death
+      or personal injury from negligence cannot be excluded by contract.
+      https://www.legislation.gov.uk/ukpga/1977/50/section/2
+
+  - id: nda-return-destruction
+    title: Return or destruction of information
+    standard: >
+      On request or termination, return or destroy Confidential Information, with
+      a carve-out to retain copies required by law or held in routine backups.
+    acceptable: >
+      Return/destruction with or without the backup carve-out, provided the
+      timeframe to comply is at least 14 days.
+    escalate: >
+      A requirement to certify destruction within an unreasonably short window
+      (under 7 days), or with no carve-out for legally-required retention or
+      automated backups.
+    standard_redline: >
+      Add a carve-out: "the Receiving Party may retain copies required by law,
+      regulation, or its standard automated backup procedures, which remain
+      subject to the confidentiality obligations of this Agreement", and allow at
+      least 30 days to comply.

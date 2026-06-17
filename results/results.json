@@ -1,0 +1,594 @@
+[
+  {
+    "file": "nda-01-northwind.txt",
+    "model": "claude-opus-4-8",
+    "seconds": 22.3,
+    "escalate": false,
+    "triage": {
+      "doc_type": "mutual_nda",
+      "counterparty": "Northwind Analytics Ltd",
+      "priority": "medium",
+      "reasoning": "Standard mutual NDA with typical confidentiality terms, mutual obligations, 3-year term, and England & Wales governing law. No unusual or high-risk clauses."
+    },
+    "findings": [
+      {
+        "position_id": "nda-mutuality",
+        "title": "Mutuality",
+        "assessment": "standard",
+        "clause_quote": "Each party may be referred to as a \"Disclosing Party\" when disclosing Confidential Information and a \"Receiving Party\" when receiving it.",
+        "rationale": "Obligations run in both directions; defined terms apply to either party. Matches standard mutual position.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "nda-definition-carveouts",
+        "title": "Definition of Confidential Information \u2014 carve-outs",
+        "assessment": "standard",
+        "clause_quote": "(c) is independently developed by the Receiving Party without use of or reference to the Disclosing Party's Confidential Information;",
+        "rationale": "All four standard exclusions are present, including the critical independent-development carve-out and public-domain carve-out.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "nda-term",
+        "title": "Duration of confidentiality obligations",
+        "assessment": "standard",
+        "clause_quote": "shall continue for a period of three (3) years from the date of disclosure of the relevant Confidential Information.",
+        "rationale": "Three years from disclosure matches the standard position exactly.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "nda-governing-law",
+        "title": "Governing law and jurisdiction",
+        "assessment": "standard",
+        "clause_quote": "This Agreement is governed by the laws of England and Wales, and the parties submit to the exclusive jurisdiction of the courts of England and Wales.",
+        "rationale": "England and Wales law and exclusive jurisdiction is the standard position.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "nda-non-compete",
+        "title": "Non-compete / restriction on use",
+        "assessment": "standard",
+        "clause_quote": "Nothing in this Agreement grants either party any right or licence under any intellectual property of the other.",
+        "rationale": "No non-compete or use restriction beyond protecting Confidential Information; clause 7 confirms no IP licence and no obligation to proceed. Matches standard.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "nda-liability",
+        "title": "Liability and indemnities",
+        "assessment": "standard",
+        "clause_quote": "",
+        "rationale": "Agreement is silent on liability caps and contains no indemnities, matching the standard silent position. No UCTA 1977 s.2(1) concern as no exclusions are present.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "nda-return-destruction",
+        "title": "Return or destruction of information",
+        "assessment": "standard",
+        "clause_quote": "the Receiving Party shall, within thirty (30) days, return or destroy all Confidential Information, save that it may retain copies required by law or held in routine automated backups, which remain subject to this Agreement.",
+        "rationale": "30-day window exceeds the 14-day minimum and includes carve-outs for legally-required retention and automated backups. Matches standard.",
+        "suggested_redline": ""
+      }
+    ],
+    "summary": "Clean mutual NDA. All seven relevant playbook positions are met at the standard level: mutual obligations, all four definition carve-outs (including independent development), a 3-year term, England and Wales governing law, no non-compete/use restriction with a no-licence clause, silence on liability with no indemnities, and a 30-day return/destruction provision with appropriate carve-outs. No non-solicitation clause is present, which aligns with the standard position that NDAs should not restrict hiring. No escalations required.",
+    "reply": "Dear Northwind Analytics Ltd team,\n\nThank you for sharing the mutual NDA.\n\nWe've reviewed the document and are pleased to confirm it's acceptable as drafted. There are no changes we need to make, so we're happy to proceed to signature.\n\nPlease let us know the best way to move forward, and we'll arrange signing at your convenience.\n\nBest regards,\nPortSwigger Commercial Team"
+  },
+  {
+    "file": "nda-02-quillford.txt",
+    "model": "claude-opus-4-8",
+    "seconds": 25.8,
+    "escalate": true,
+    "triage": {
+      "doc_type": "mutual_nda",
+      "counterparty": "Quillford Systems Inc.",
+      "priority": "high",
+      "reasoning": "This is a mutual confidentiality agreement. Mostly standard terms (mutual obligations, standard exclusions, England & Wales governing law), but Clause 4 imposes perpetual/indefinite confidentiality obligations, which is unusual and high-risk versus a fixed term, warranting elevated review."
+    },
+    "findings": [
+      {
+        "position_id": "nda-mutuality",
+        "title": "Mutuality",
+        "assessment": "standard",
+        "clause_quote": "Each party may act as a disclosing party (\"Discloser\") or receiving party (\"Recipient\").",
+        "rationale": "Genuinely mutual; both parties' information is protected and obligations run both directions.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "nda-definition-carveouts",
+        "title": "Definition of Confidential Information \u2014 carve-outs",
+        "assessment": "standard",
+        "clause_quote": "(a) is in the public domain other than through breach of this agreement; (b) was already in the Recipient's possession prior to disclosure; (c) is independently developed by the Recipient without reference to the Confidential Information; or (d) is received from a third party entitled to disclose it.",
+        "rationale": "All four standard exclusions present, including the public-domain and independent-development carve-outs.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "nda-term",
+        "title": "Duration of confidentiality obligations",
+        "assessment": "escalate",
+        "clause_quote": "The obligations of confidentiality under this agreement shall remain in force in perpetuity and shall survive any termination of discussions between the parties indefinitely.",
+        "rationale": "Perpetual/indefinite confidentiality obligations fall in the escalate band \u2014 an unbounded operational burden. Playbook standard is 3 years (acceptable 2\u20135).",
+        "suggested_redline": "Replace with: \"for a period of three (3) years from the date of disclosure.\" (Trade secrets may remain confidential for as long as they qualify as trade secrets.)"
+      },
+      {
+        "position_id": "nda-governing-law",
+        "title": "Governing law and jurisdiction",
+        "assessment": "standard",
+        "clause_quote": "governed by the laws of England and Wales, and the parties submit to the exclusive jurisdiction of the courts of England and Wales.",
+        "rationale": "Matches standard position exactly.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "nda-non-compete",
+        "title": "Non-compete / restriction on use",
+        "assessment": "standard",
+        "clause_quote": "This agreement does not grant any licence or other right in respect of either party's intellectual property, and imposes no obligation to proceed with any transaction.",
+        "rationale": "No restriction on developing competing products; confirms no licence/residual rights. Matches standard.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "nda-return-destruction",
+        "title": "Return or destruction of information",
+        "assessment": "standard",
+        "clause_quote": "the Recipient shall return or destroy the Confidential Information within thirty (30) days, save for copies required to be retained by law or by automated backup systems.",
+        "rationale": "30-day window (well above 14 days) with carve-outs for legally-required retention and automated backups. Matches standard.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "nda-liability",
+        "title": "Liability and indemnities",
+        "assessment": "standard",
+        "clause_quote": "",
+        "rationale": "Agreement is silent on liability caps and contains no indemnities, which matches the standard position.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "nda-non-solicit",
+        "title": "Non-solicitation of employees",
+        "assessment": "standard",
+        "clause_quote": "",
+        "rationale": "No non-solicitation clause present, which is the standard position for an NDA.",
+        "suggested_redline": ""
+      }
+    ],
+    "summary": "The agreement is a clean mutual NDA with all four standard carve-outs, England & Wales governing law, a reasonable 30-day return/destruction window with appropriate retention carve-outs, no non-solicit, no non-compete, and no indemnities. The only issue requiring escalation is Clause 4, which imposes perpetual/indefinite confidentiality obligations \u2014 outside the acceptable 2\u20135 year band and an unbounded burden. Recommend replacing with a 3-year term.",
+    "reply": "Dear Quillford Systems team,\n\nThank you for sharing the mutual NDA. We've reviewed it and are pleased to say it's almost ready to sign. We'd like to propose just one adjustment before we proceed:\n\n**Duration of confidentiality obligations:** We'd like to set the confidentiality period at three (3) years from the date of disclosure, with the understanding that any trade secrets will remain protected for as long as they continue to qualify as trade secrets.\n\nOnce we've agreed on this point, we'll be happy to move ahead to signature. Please don't hesitate to reach out if you'd like to discuss.\n\nBest regards,\nPortSwigger Commercial Team"
+  },
+  {
+    "file": "nda-03-vextra.txt",
+    "model": "claude-opus-4-8",
+    "seconds": 40.1,
+    "escalate": true,
+    "triage": {
+      "doc_type": "mutual_nda",
+      "counterparty": "Vextra Holdings LLC",
+      "priority": "high",
+      "reasoning": "This is a one-way NDA with PortSwigger as Recipient only (one-sided obligations). It contains an unusual high-risk term: a 24-month non-solicitation clause unrelated to confidentiality, plus broad confidential info definition. Warrants elevated review."
+    },
+    "findings": [
+      {
+        "position_id": "nda-mutuality",
+        "title": "Mutuality",
+        "assessment": "escalate",
+        "clause_quote": "Vextra wishes to disclose certain confidential information to the Recipient ... 2. OBLIGATIONS OF THE RECIPIENT The Recipient shall hold the Confidential Information in strict confidence",
+        "rationale": "This is a genuinely one-way NDA: only Vextra is the Disclosing Party and PortSwigger is solely the Recipient. None of PortSwigger's own confidential information is protected. The playbook prohibits signing one-way NDAs as the unprotected side.",
+        "suggested_redline": "Amend defined terms so that \"Disclosing Party\" and \"Receiving Party\" each mean \"either party as the context requires\", and confirm all confidentiality obligations run in both directions."
+      },
+      {
+        "position_id": "nda-definition-carveouts",
+        "title": "Definition of Confidential Information \u2014 carve-outs",
+        "assessment": "escalate",
+        "clause_quote": "The foregoing obligations do not apply to information that is or becomes publicly available other than through breach by the Recipient, or that the Recipient can show was lawfully in its possession before disclosure.",
+        "rationale": "Only the public-domain and prior-possession carve-outs are present. The independent-development carve-out (and the third-party lawful-receipt carve-out) is missing, which exposes our own R&D.",
+        "suggested_redline": "Add the standard exclusions, in particular: \"information that the Receiving Party develops independently without reference to the Disclosing Party's Confidential Information\" and \"information lawfully received from a third party without breach of any obligation of confidence.\""
+      },
+      {
+        "position_id": "nda-non-solicit",
+        "title": "Non-solicitation of employees",
+        "assessment": "escalate",
+        "clause_quote": "for a period of twenty-four (24) months following its termination, the Recipient shall not, directly or indirectly, solicit for employment or employ any employee, contractor, or consultant of Vextra.",
+        "rationale": "The non-solicit runs 24 months (over the 12-month limit), is one-way against PortSwigger, covers all personnel rather than those involved in the disclosure, and has no general-advertising carve-out. Restrictive covenants do not belong in an NDA.",
+        "suggested_redline": "Delete the non-solicitation clause. If the counterparty insists, narrow it to 12 months, make it mutual, limit it to personnel directly involved in the disclosure, and add a general-advertising/job-board carve-out."
+      },
+      {
+        "position_id": "nda-term",
+        "title": "Duration of confidentiality obligations",
+        "assessment": "standard",
+        "clause_quote": "This Agreement shall remain in effect for three (3) years from the date of disclosure of the relevant Confidential Information.",
+        "rationale": "Three years from disclosure matches the standard position.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "nda-governing-law",
+        "title": "Governing law and jurisdiction",
+        "assessment": "standard",
+        "clause_quote": "governed by the laws of England and Wales and the parties submit to the exclusive jurisdiction of the courts of England and Wales.",
+        "rationale": "England and Wales governing law and exclusive jurisdiction matches the standard position.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "nda-return-destruction",
+        "title": "Return or destruction of information",
+        "assessment": "acceptable",
+        "clause_quote": "the Recipient shall return or destroy all Confidential Information within thirty (30) days and certify such destruction in writing.",
+        "rationale": "The 30-day window is comfortably above the minimum, but there is no carve-out for legally-required retention or routine automated backups. An edit would improve our position.",
+        "suggested_redline": "Add: \"the Recipient may retain copies required by law, regulation, or its standard automated backup procedures, which remain subject to the confidentiality obligations of this Agreement.\""
+      },
+      {
+        "position_id": "nda-liability",
+        "title": "Liability and indemnities",
+        "assessment": "standard",
+        "clause_quote": "",
+        "rationale": "The Agreement is silent on liability caps and contains no indemnities, which matches the standard position. No death/personal-injury exclusion issue arises (no liability exclusion present).",
+        "suggested_redline": ""
+      }
+    ],
+    "summary": "This is a one-way NDA with PortSwigger as the sole, unprotected Recipient \u2014 a red line requiring escalation. Two further escalations: the definition omits the independent-development carve-out (exposing our R&D), and a 24-month, one-way, all-personnel non-solicit is buried in the NDA. Term and governing law are standard. Return/destruction is acceptable but should gain a legal-retention/backup carve-out. Liability is appropriately silent.",
+    "reply": "Dear Vextra Holdings team,\n\nThank you for sharing the draft mutual NDA. We've reviewed it and are pleased to say we're close to signing. There are just a few changes we'd like to make before we proceed:\n\n1. **Mutual obligations** \u2013 We'd like to confirm the agreement works equally in both directions. To do this, we suggest defining \"Disclosing Party\" and \"Receiving Party\" as either party, depending on the context, so the confidentiality commitments apply to both of us in the same way.\n\n2. **Confidential information \u2013 standard exclusions** \u2013 We'd like to add two commonly used carve-outs: information that a party develops independently without using the other's confidential information, and information lawfully received from a third party who was free to share it.\n\n3. **Non-solicitation of employees** \u2013 We'd prefer to remove this clause, as it isn't typical for an NDA. If you feel strongly about keeping it, we'd ask to narrow it so that it: applies for 12 months, runs both ways, covers only people directly involved in the disclosure, and doesn't restrict general job adverts or recruitment via job boards.\n\n4. **Return or destruction of information** \u2013 We'd like to add a short, practical note allowing each party to keep copies required by law, regulation, or routine automated backups. Any retained copies would, of course, remain protected by the confidentiality terms of the agreement.\n\nWe're happy to discuss any of these points if helpful. Once they're reflected, we'll be glad to move to signature.\n\nBest regards,\nPortSwigger Commercial Team"
+  },
+  {
+    "file": "nda-04-meridian.txt",
+    "model": "claude-opus-4-8",
+    "seconds": 36.2,
+    "escalate": true,
+    "triage": {
+      "doc_type": "mutual_nda",
+      "counterparty": "Meridian Defence Technologies FZ-LLC",
+      "priority": "high",
+      "reasoning": "This is a mutual NDA. Clause 4 is unusual and high-risk for an NDA, imposing a 12-month non-compete restricting PortSwigger from developing/selling competing products. Foreign governing law (Dubai/DIFC) also adds risk, warranting high priority."
+    },
+    "findings": [
+      {
+        "position_id": "nda-mutuality",
+        "title": "Mutuality",
+        "assessment": "standard",
+        "clause_quote": "Each party may disclose (\"Disclosing Party\") or receive (\"Receiving Party\") Confidential Information.",
+        "rationale": "Obligations run in both directions; both parties are Disclosing and Receiving Party. Matches standard mutual position.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "nda-definition-carveouts",
+        "title": "Definition of Confidential Information \u2014 carve-outs",
+        "assessment": "escalate",
+        "clause_quote": "Confidential Information does not include information that (a) is publicly available without breach of this Agreement, or (b) was already known to the Receiving Party at the time of disclosure.",
+        "rationale": "Only the public-domain and prior-knowledge carve-outs are present. The independent-development carve-out (and lawful third-party receipt) is missing, which exposes our own R&D. Playbook requires the independent-development exclusion.",
+        "suggested_redline": "Add the standard exclusions, in particular: \"(c) information that the Receiving Party develops independently without reference to the Disclosing Party's Confidential Information; and (d) information lawfully received from a third party without breach of any obligation of confidentiality.\""
+      },
+      {
+        "position_id": "nda-term",
+        "title": "Duration of confidentiality obligations",
+        "assessment": "standard",
+        "clause_quote": "The confidentiality obligations under this Agreement shall continue for three (3) years from the date of disclosure.",
+        "rationale": "3 years from disclosure matches the standard position exactly.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "nda-non-compete",
+        "title": "Non-compete / restriction on use",
+        "assessment": "escalate",
+        "clause_quote": "each party agrees that it shall not develop, market, or sell any product or service that competes with the products or services of the other party in the field of the potential collaboration.",
+        "rationale": "Clause 4 restricts our freedom to develop, market and sell competing products \u2014 a red line for a security-tooling business. Any use-restriction beyond the duty not to misuse Confidential Information is out of scope for an NDA.",
+        "suggested_redline": "Delete clause 4 (Restriction on Competing Activities) entirely. Confirm the no-licence/no-residual-rights position: the NDA grants no IP rights and does not restrict independent development."
+      },
+      {
+        "position_id": "nda-return-destruction",
+        "title": "Return or destruction of information",
+        "assessment": "standard",
+        "clause_quote": "the Receiving Party shall within thirty (30) days return or destroy the Confidential Information, save for copies required by law or held in routine backups.",
+        "rationale": "30-day window (well above the 7-day floor) with carve-outs for legally-required retention and routine backups. Matches standard position.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "nda-governing-law",
+        "title": "Governing law and jurisdiction",
+        "assessment": "escalate",
+        "clause_quote": "governed by and construed in accordance with the laws of the Emirate of Dubai, and the parties irrevocably submit to the exclusive jurisdiction of the courts of the Dubai International Financial Centre.",
+        "rationale": "Dubai / DIFC is outside the accepted list (England and Wales, Scotland, Northern Ireland, Ireland, or a US state). A jurisdiction with no prior comfort must be reviewed by a human.",
+        "suggested_redline": "Change governing law and jurisdiction to England and Wales with exclusive jurisdiction of the courts of England and Wales. If the counterparty insists on Dubai/DIFC, flag for a human \u2014 do not auto-accept."
+      },
+      {
+        "position_id": "nda-non-solicit",
+        "title": "Non-solicitation of employees",
+        "assessment": "standard",
+        "clause_quote": "",
+        "rationale": "No non-solicitation clause is present, which matches the standard position that an NDA should protect information, not restrict hiring.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "nda-liability",
+        "title": "Liability and indemnities",
+        "assessment": "standard",
+        "clause_quote": "",
+        "rationale": "The agreement is silent on liability caps and contains no indemnities, which is consistent with the standard position.",
+        "suggested_redline": ""
+      }
+    ],
+    "summary": "The NDA is sound on mutuality, term (3 years), return/destruction (30 days with carve-outs), and is silent on liability/non-solicit. Three escalations: (1) Clause 2 omits the independent-development carve-out, exposing our R&D; (2) Clause 4 is a non-compete restricting our ability to develop/market/sell competing products \u2014 a red line; (3) Clause 7 selects Dubai/DIFC governing law and jurisdiction, outside our accepted list. All three require human review.",
+    "reply": "Subject: Mutual NDA \u2013 A Few Changes Before We Sign\n\nDear Meridian Defence Technologies team,\n\nThank you for sharing the mutual NDA. We've reviewed it and are keen to move forward. Before signing, we have a small number of changes we'd like to agree:\n\n1. **Confidential Information \u2013 exclusions:** We'd like to add two standard carve-outs to the definition. Specifically, information that we develop independently without reference to your confidential information, and information we lawfully receive from a third party who is not under any confidentiality obligation. These are common exceptions and protect both sides equally.\n\n2. **Restriction on competing activities (Clause 4):** We'd ask to remove this clause in full. As an NDA, this document is intended to protect confidential information rather than restrict either party's wider business activities. To be clear on the related point: we understand the NDA grants no intellectual property or licence rights, leaves no residual rights, and does not restrict either party's independent development.\n\n3. **Governing law and jurisdiction:** We'd like this to be governed by the laws of England and Wales, with the courts of England and Wales having exclusive jurisdiction.\n\nIf the governing law point is difficult for you, please do let us know rather than assuming it's settled, as we'd want to discuss it directly.\n\nWe're happy to proceed to signature once these points are reflected. Please don't hesitate to get in touch if you'd like to talk anything through.\n\nKind regards,\nPortSwigger Commercial Team"
+  },
+  {
+    "file": "nda-05-cascade.txt",
+    "model": "claude-opus-4-8",
+    "seconds": 22.2,
+    "escalate": false,
+    "triage": {
+      "doc_type": "mutual_nda",
+      "counterparty": "Cascade Cloud, Inc.",
+      "priority": "medium",
+      "reasoning": "Standard mutual NDA with typical confidentiality terms, exclusions, 4-year term, and return/destruction clause. Governing law is Delaware rather than PortSwigger's usual jurisdiction, but this is a fairly common negotiable point, not unusual enough to elevate priority."
+    },
+    "findings": [
+      {
+        "position_id": "nda-mutuality",
+        "title": "Mutuality",
+        "assessment": "standard",
+        "clause_quote": "Each party may be a \"Disclosing Party\" or a \"Receiving Party\" as the context requires, and the obligations apply equally to both parties.",
+        "rationale": "Fully mutual; obligations run in both directions.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "nda-definition-carveouts",
+        "title": "Definition of Confidential Information \u2014 carve-outs",
+        "assessment": "standard",
+        "clause_quote": "Confidential Information excludes information that (a) is or becomes public without breach by the Receiving Party; (b) was already known to the Receiving Party; (c) is independently developed by the Receiving Party without reference to the Confidential Information; or (d) is received from a third party free to disclose it.",
+        "rationale": "All four standard carve-outs present, including the independent-development carve-out that protects our R&D.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "nda-term",
+        "title": "Duration of confidentiality obligations",
+        "assessment": "acceptable",
+        "clause_quote": "shall continue for a period of four (4) years from the date of disclosure of the relevant Confidential Information.",
+        "rationale": "Four years sits within the acceptable 2-5 year band, though longer than our standard 3 years.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "nda-return-destruction",
+        "title": "Return or destruction of information",
+        "assessment": "standard",
+        "clause_quote": "the Receiving Party shall within thirty (30) days return or destroy the Confidential Information, save for copies required by law or held in routine automated backups.",
+        "rationale": "30-day window and carve-out for legally-required retention and automated backups match our standard position.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "nda-non-compete",
+        "title": "Non-compete / restriction on use",
+        "assessment": "standard",
+        "clause_quote": "Nothing in this Agreement grants either party any right or licence under the other's intellectual property, and neither party is obliged to proceed with any transaction.",
+        "rationale": "No use-restriction or non-compete; confirms no IP licence granted, consistent with our standard.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "nda-governing-law",
+        "title": "Governing law and jurisdiction",
+        "assessment": "acceptable",
+        "clause_quote": "governed by the laws of the State of Delaware, and the parties submit to the exclusive jurisdiction of the state and federal courts located in the State of Delaware.",
+        "rationale": "Delaware is on the pre-accepted jurisdiction list, so acceptable though not our standard England and Wales.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "nda-non-solicit",
+        "title": "Non-solicitation of employees",
+        "assessment": "standard",
+        "clause_quote": "",
+        "rationale": "No non-solicitation clause present, which matches our standard position that NDAs should not restrict hiring.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "nda-liability",
+        "title": "Liability and indemnities",
+        "assessment": "standard",
+        "clause_quote": "",
+        "rationale": "Agreement is silent on liability caps and contains no indemnities, consistent with our standard position.",
+        "suggested_redline": ""
+      }
+    ],
+    "summary": "Clean mutual NDA. All positions are standard or within the acceptable band. The 4-year term and Delaware governing law are acceptable deviations from our standard 3-year/England and Wales positions but require no escalation. No omissions of material clauses (carve-outs including independent development are present; no problematic non-solicit, non-compete, or indemnity). No human review required.",
+    "reply": "Dear Cascade Cloud team,\n\nThank you for sharing the mutual NDA. We've completed our review and are pleased to confirm that the document is acceptable as drafted.\n\nWe're happy to proceed to signature and look forward to working with you. Please let us know the best way to coordinate signing, and we'll move quickly on our side.\n\nBest regards,\nPortSwigger Commercial Team"
+  },
+  {
+    "file": "of-01-harberton.txt",
+    "model": "claude-opus-4-8",
+    "seconds": 16.8,
+    "escalate": false,
+    "triage": {
+      "doc_type": "order_form",
+      "counterparty": "Harberton Software Ltd",
+      "priority": "medium",
+      "reasoning": "Standard Burp Suite Enterprise subscription order (GBP 42,000/yr) referencing an MSA. Terms are commercially typical: 30-day payment, capped renewal pricing, mutual liability cap at 12 months' fees with standard carve-outs, DPA incorporated, and England & Wales governing law. No unusual or high-risk provisions and moderate value, so medium priority."
+    },
+    "findings": [
+      {
+        "position_id": "of-payment-terms",
+        "title": "Payment terms",
+        "assessment": "standard",
+        "clause_quote": "The Customer shall pay all undisputed invoiced amounts within thirty (30) days of the date of invoice.",
+        "rationale": "Net 30 from invoice date, matching the standard position.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "of-auto-renewal",
+        "title": "Auto-renewal and notice period",
+        "assessment": "standard",
+        "clause_quote": "automatically renew for successive periods of twelve (12) months unless either party gives written notice of non-renewal at least thirty (30) days before the end of the then-current term",
+        "rationale": "Annual auto-renewal with 30-day mutual notice, matching the standard position.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "of-price-uplift",
+        "title": "Renewal price uplift",
+        "assessment": "standard",
+        "clause_quote": "Fees for any renewal term shall not increase by more than the greater of (a) the percentage increase in the UK Consumer Prices Index over the prior term, or (b) five percent (5%).",
+        "rationale": "Uplift capped at greater of CPI or 5%, matching standard.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "of-liability-cap",
+        "title": "Limitation of liability",
+        "assessment": "standard",
+        "clause_quote": "The aggregate liability of each party under or in connection with this Order Form shall not exceed the total fees paid or payable in the twelve (12) months preceding the event giving rise to the claim. Nothing limits liability for death or personal injury caused by negligence, fraud, or breach of confidentiality.",
+        "rationale": "Mutual 12-month fees cap with the standard carve-outs preserved. The death/personal-injury carve-out is correctly retained, satisfying UCTA 1977 s.2(1).",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "of-data-protection",
+        "title": "Data protection",
+        "assessment": "standard",
+        "clause_quote": "Where the Supplier processes personal data on behalf of the Customer, the parties' standard Data Processing Addendum applies and is incorporated by reference.",
+        "rationale": "Standard DPA incorporated by reference where personal data is processed, satisfying UK GDPR Art 28 and matching the standard position.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "of-governing-law",
+        "title": "Governing law and jurisdiction",
+        "assessment": "standard",
+        "clause_quote": "This Order Form is governed by the laws of England and Wales, and the parties submit to the exclusive jurisdiction of the courts of England and Wales.",
+        "rationale": "England and Wales governing law and exclusive jurisdiction, matching standard.",
+        "suggested_redline": ""
+      }
+    ],
+    "summary": "The Order Form is clean and aligns with the playbook on all touched positions: Net 30 payment, annual auto-renewal with 30-day notice, CPI/5% uplift cap, mutual 12-month liability cap with statutory carve-outs preserved, standard DPA incorporated, and England & Wales governing law. No termination-for-convenience clause is present, which is consistent with the standard position (no mid-term convenience termination). No escalations required.",
+    "reply": "Dear Harberton Software Ltd,\n\nThank you for sharing the order form.\n\nWe're pleased to confirm that the document is acceptable as it stands, and we're happy to proceed to signature. There are no changes needed from our side.\n\nPlease let us know the best way to move forward, and we'll be glad to assist with the next steps.\n\nKind regards,\nPortSwigger Commercial Team"
+  },
+  {
+    "file": "of-02-pinnacle.txt",
+    "model": "claude-opus-4-8",
+    "seconds": 27.3,
+    "escalate": true,
+    "triage": {
+      "doc_type": "order_form",
+      "counterparty": "Pinnacle Retail Group plc",
+      "priority": "high",
+      "reasoning": "Order form for Burp Suite Enterprise at GBP 180,000/year, but clause 5 grants the Supplier unlimited liability and clause 4 uncapped renewal pricing\u2014both unusual high-risk terms requiring escalation."
+    },
+    "findings": [
+      {
+        "position_id": "of-payment-terms",
+        "title": "Payment terms",
+        "assessment": "standard",
+        "clause_quote": "The Customer shall pay undisputed invoiced amounts within thirty (30) days of the date of invoice.",
+        "rationale": "Net 30 from date of invoice matches the standard position.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "of-auto-renewal",
+        "title": "Auto-renewal and notice period",
+        "assessment": "escalate",
+        "clause_quote": "unless the Customer gives written notice of non-renewal at least ninety (90) days before the end of the then-current term",
+        "rationale": "A 90-day non-renewal notice period exceeds the 60-day maximum acceptable band, locking the customer in with an over-long exit window.",
+        "suggested_redline": "Set renewal to successive 12-month terms with a 30-day notice period before each renewal date, and confirm a clear right not to renew."
+      },
+      {
+        "position_id": "of-price-uplift",
+        "title": "Renewal price uplift",
+        "assessment": "escalate",
+        "clause_quote": "renewal fees are not subject to any cap",
+        "rationale": "Uncapped renewal price increases are an open-ended commercial commitment and fall squarely in the escalate band.",
+        "suggested_redline": "Add: \"Fees for any renewal term shall not increase by more than the greater of (a) the percentage increase in CPI over the prior term, or (b) five percent (5%).\""
+      },
+      {
+        "position_id": "of-liability-cap",
+        "title": "Limitation of liability",
+        "assessment": "escalate",
+        "clause_quote": "The Supplier's liability under or in connection with this Order Form shall be unlimited in respect of any loss or damage suffered by the Customer",
+        "rationale": "This is uncapped, one-way liability favouring the Customer \u2014 clear escalate. It also lacks the standard mutual cap and carve-outs; note the death/personal-injury carve-out cannot be excluded under the Unfair Contract Terms Act 1977 s.2(1).",
+        "suggested_redline": "Replace with a mutual cap: \"the aggregate liability of each party shall not exceed the total fees paid or payable in the twelve (12) months preceding the event giving rise to the claim\", retaining the standard carve-outs for death/personal injury, fraud and breach of confidentiality."
+      },
+      {
+        "position_id": "of-data-protection",
+        "title": "Data protection",
+        "assessment": "standard",
+        "clause_quote": "The parties' standard Data Processing Addendum applies where the Supplier processes personal data on behalf of the Customer.",
+        "rationale": "Incorporates the standard DPA by reference where personal data is processed, consistent with UK GDPR Art 28 requirements.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "of-governing-law",
+        "title": "Governing law and jurisdiction",
+        "assessment": "standard",
+        "clause_quote": "governed by the laws of England and Wales, and the parties submit to the exclusive jurisdiction of the courts of England and Wales",
+        "rationale": "England and Wales governing law and exclusive jurisdiction matches the standard position.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "of-termination-convenience",
+        "title": "Termination for convenience",
+        "assessment": "standard",
+        "clause_quote": "",
+        "rationale": "The Order Form contains no termination-for-convenience right, consistent with the standard position that neither party may terminate for convenience mid-term.",
+        "suggested_redline": ""
+      }
+    ],
+    "summary": "Four clean positions (payment, data protection, governing law, no convenience termination). Three escalations: a 90-day renewal notice period (exceeds 60-day cap), uncapped renewal pricing, and unlimited one-way liability in the Customer's favour (which also omits the standard mutual cap and UCTA 1977 s.2(1) carve-outs). All three should go to a human.",
+    "reply": "Dear Pinnacle Retail Group team,\n\nThank you for sharing the order form and for your time working through it with us. We're keen to get this finalised, and there are just a few points we'd like to confirm before signing:\n\n1. **Renewal terms** \u2013 We'd like to set the agreement to renew automatically for successive 12-month terms, with a 30-day notice period ahead of each renewal date, and to confirm a clear right for either party not to renew.\n\n2. **Renewal pricing** \u2013 We'd like to include a cap on any renewal increase, so that fees won't rise by more than the greater of the CPI increase over the prior term or 5%.\n\n3. **Limitation of liability** \u2013 We'd like to move to a mutual cap, so that each party's total liability is limited to the fees paid or payable in the 12 months before the relevant claim. The usual exceptions would still apply for death or personal injury, fraud, and breach of confidentiality.\n\nOnce these are agreed, we'll be very happy to proceed to signature. Please let us know if it would help to talk any of these through.\n\nKind regards,\nPortSwigger Commercial Team"
+  },
+  {
+    "file": "of-03-greenfield.txt",
+    "model": "claude-opus-4-8",
+    "seconds": 31.2,
+    "escalate": true,
+    "triage": {
+      "doc_type": "order_form",
+      "counterparty": "Greenfield Health Systems, Inc.",
+      "priority": "high",
+      "reasoning": "Standard Burp Suite Enterprise order form, but contains several non-standard/high-risk customer-favorable terms: termination for convenience with pro-rata refund, renewal price cap, and 45-day payment terms, plus a sizable USD 96,000 annual value."
+    },
+    "findings": [
+      {
+        "position_id": "of-payment-terms",
+        "title": "Payment terms",
+        "assessment": "acceptable",
+        "clause_quote": "The Customer shall pay undisputed invoiced amounts within forty-five (45) days of the date of invoice.",
+        "rationale": "Net 45 days sits within the acceptable net 14\u201360 band, though longer than our standard net 30. Payment is not tied to acceptance/milestones, so no escalation.",
+        "suggested_redline": "Change payment terms to \"within thirty (30) days of the date of invoice.\""
+      },
+      {
+        "position_id": "of-auto-renewal",
+        "title": "Auto-renewal and notice period",
+        "assessment": "standard",
+        "clause_quote": "automatically renews for successive 12-month periods unless either party gives written notice of non-renewal at least thirty (30) days before the end of the then-current term",
+        "rationale": "Annual auto-renewal with a 30-day mutual notice period matches our standard position.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "of-price-uplift",
+        "title": "Renewal price uplift",
+        "assessment": "standard",
+        "clause_quote": "Fees for any renewal term shall not increase by more than five percent (5%) over the prior term.",
+        "rationale": "Renewal uplift is capped at 5%, within standard. The cap is fixed rather than greater of CPI/5%, which is tighter (more favourable) for us, so no action needed.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "of-liability-cap",
+        "title": "Limitation of liability",
+        "assessment": "standard",
+        "clause_quote": "The aggregate liability of each party shall not exceed the total fees paid in the twelve (12) months preceding the claim, with the usual carve-outs for death or personal injury, fraud, and breach of confidentiality.",
+        "rationale": "Mutual cap at trailing 12 months' fees with the standard carve-outs, including death/personal injury as required by UCTA 1977 s.2(1). Matches standard.",
+        "suggested_redline": ""
+      },
+      {
+        "position_id": "of-termination-convenience",
+        "title": "Termination for convenience",
+        "assessment": "escalate",
+        "clause_quote": "The Customer may terminate this Order Form for convenience at any time on thirty (30) days' written notice, and upon such termination the Supplier shall refund a pro-rata portion of any pre-paid fees for the unused remainder of the term.",
+        "rationale": "Customer convenience termination with a pro-rata refund of pre-paid fees falls in the escalate band \u2014 it undermines committed revenue for the term.",
+        "suggested_redline": "Remove the refund on convenience termination: \"...on thirty (30) days' written notice, with no refund of pre-paid fees for the committed term.\""
+      },
+      {
+        "position_id": "of-data-protection",
+        "title": "Data protection",
+        "assessment": "escalate",
+        "clause_quote": "",
+        "rationale": "Customer is a healthcare provider operating patient-facing digital services, so personal (likely special-category) data may be processed in connection with the service, yet no DPA is incorporated. A written processor contract is mandatory under UK GDPR Art 28(3), read with the Data Protection Act 2018. Missing DPA is a compliance gap requiring human review.",
+        "suggested_redline": "Incorporate our standard DPA by reference where personal data is processed; flag for a human to confirm whether personal data is in scope and that GDPR-compliant terms apply."
+      },
+      {
+        "position_id": "of-governing-law",
+        "title": "Governing law and jurisdiction",
+        "assessment": "acceptable",
+        "clause_quote": "This Order Form is governed by the laws of the State of Delaware, and the parties submit to the exclusive jurisdiction of the courts located in the State of Delaware.",
+        "rationale": "Delaware is on the acceptable list of jurisdictions (US states commonly Delaware or New York), so no escalation required.",
+        "suggested_redline": ""
+      }
+    ],
+    "summary": "Most clauses are standard or within acceptable bands. Two escalations: the convenience-termination clause includes a pro-rata refund of pre-paid fees (undermines committed revenue), and there is no DPA despite the Customer being a healthcare provider likely processing personal data (UK GDPR Art 28 gap). Payment terms (net 45) and Delaware governing law are acceptable; redline available to tighten payment to net 30.",
+    "reply": "Subject: Our proposed changes to the Order Form\n\nDear Greenfield Health Systems team,\n\nThank you for sharing the Order Form. We've reviewed it and are pleased to say we're close to being able to sign. Before we do, there are a few changes we'd like to confirm with you:\n\n1. **Payment terms** \u2013 We'd like to set payment as due within thirty (30) days of the invoice date.\n\n2. **Termination for convenience** \u2013 We're happy to keep the option to terminate for convenience on thirty (30) days' written notice, but on the basis that pre-paid fees for the committed term are not refunded.\n\n3. **Data protection** \u2013 Where personal data is involved, we'd like to incorporate our standard Data Protection Addendum by reference. We'd also like to check with you whether personal data is in scope here so we can make sure the appropriate GDPR-compliant terms are in place.\n\nIf these work for you, we'll be glad to move ahead to signature. Please let us know if you'd like to discuss any of the points above.\n\nBest regards,\nPortSwigger Commercial Team"
+  }
+]

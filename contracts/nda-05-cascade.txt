@@ -1,0 +1,45 @@
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+This Mutual Non-Disclosure Agreement (the "Agreement") is made on 9 June 2026
+between PortSwigger Ltd ("Company") and Cascade Cloud, Inc., a Delaware
+corporation ("Counterparty"). Each party may be a "Disclosing Party" or a
+"Receiving Party" as the context requires, and the obligations apply equally to
+both parties.
+
+1. CONFIDENTIAL INFORMATION
+"Confidential Information" means non-public information disclosed by one party to
+the other in connection with evaluating a potential commercial relationship.
+
+2. EXCLUSIONS
+Confidential Information excludes information that (a) is or becomes public
+without breach by the Receiving Party; (b) was already known to the Receiving
+Party; (c) is independently developed by the Receiving Party without reference
+to the Confidential Information; or (d) is received from a third party free to
+disclose it.
+
+3. OBLIGATIONS
+The Receiving Party shall use the Confidential Information only for the permitted
+purpose, protect it with reasonable care, and limit disclosure to personnel and
+advisers with a need to know who are bound by equivalent obligations.
+
+4. TERM
+The confidentiality obligations under this Agreement shall continue for a period
+of four (4) years from the date of disclosure of the relevant Confidential
+Information.
+
+5. RETURN OR DESTRUCTION
+On written request or termination, the Receiving Party shall within thirty (30)
+days return or destroy the Confidential Information, save for copies required by
+law or held in routine automated backups.
+
+6. NO LICENCE
+Nothing in this Agreement grants either party any right or licence under the
+other's intellectual property, and neither party is obliged to proceed with any
+transaction.
+
+7. GOVERNING LAW
+This Agreement shall be governed by the laws of the State of Delaware, and the
+parties submit to the exclusive jurisdiction of the state and federal courts
+located in the State of Delaware.
+
+Agreed by the duly authorised representatives of the parties.

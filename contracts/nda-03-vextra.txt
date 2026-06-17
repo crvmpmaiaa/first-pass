@@ -1,0 +1,45 @@
+NON-DISCLOSURE AGREEMENT
+
+This Non-Disclosure Agreement ("Agreement") is entered into on 10 June 2026
+between Vextra Holdings LLC ("Vextra") and PortSwigger Ltd ("Recipient").
+
+WHEREAS Vextra wishes to disclose certain confidential information to the
+Recipient in connection with a potential procurement exercise, and to ensure
+that such information is protected.
+
+1. CONFIDENTIAL INFORMATION
+"Confidential Information" means all information disclosed by Vextra to the
+Recipient, in any form, including but not limited to business plans, pricing,
+technical data, and the existence and contents of the parties' discussions.
+
+2. OBLIGATIONS OF THE RECIPIENT
+The Recipient shall hold the Confidential Information in strict confidence, shall
+use it solely to evaluate the potential procurement, and shall not disclose it
+to any third party without Vextra's prior written consent. The Recipient shall
+be responsible for any breach of this Agreement by its personnel.
+
+3. EXCLUSIONS
+The foregoing obligations do not apply to information that is or becomes
+publicly available other than through breach by the Recipient, or that the
+Recipient can show was lawfully in its possession before disclosure.
+
+4. NON-SOLICITATION
+During the term of this Agreement and for a period of twenty-four (24) months
+following its termination, the Recipient shall not, directly or indirectly,
+solicit for employment or employ any employee, contractor, or consultant of
+Vextra.
+
+5. TERM
+This Agreement shall remain in effect for three (3) years from the date of
+disclosure of the relevant Confidential Information.
+
+6. RETURN OF INFORMATION
+Upon Vextra's request, the Recipient shall return or destroy all Confidential
+Information within thirty (30) days and certify such destruction in writing.
+
+7. GOVERNING LAW
+This Agreement shall be governed by the laws of England and Wales and the
+parties submit to the exclusive jurisdiction of the courts of England and Wales.
+
+IN WITNESS WHEREOF the parties have executed this Agreement as of the date first
+written above.

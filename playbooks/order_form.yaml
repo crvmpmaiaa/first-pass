@@ -1,0 +1,129 @@
+# First Pass — playbook: Customer Order Form / Sales Order
+#
+# Standard positions for inbound order forms and short sales agreements where
+# the customer is buying a subscription. Same four bands as the NDA playbook.
+
+contract_type: order_form
+display_name: Customer Order Form
+version: "2026-06"
+owner: Legal
+
+positions:
+  - id: of-payment-terms
+    title: Payment terms
+    standard: >
+      Net 30 days from date of invoice.
+    acceptable: >
+      Net 14 to net 60 days. Annual prepayment is also fine.
+    escalate: >
+      Payment terms longer than 60 days, or terms tied to customer-side
+      acceptance/milestones that could defer payment indefinitely.
+    standard_redline: >
+      Change payment terms to "within thirty (30) days of the date of invoice."
+
+  - id: of-auto-renewal
+    title: Auto-renewal and notice period
+    standard: >
+      Annual term, auto-renews for successive 12-month periods unless either
+      party gives 30 days' notice before the renewal date.
+    acceptable: >
+      Notice period of 30 to 60 days. A non-auto-renewing fixed term is also fine.
+    escalate: >
+      Notice period longer than 60 days, "evergreen" renewal with no clear exit,
+      or auto-renewal for multi-year periods.
+    standard_redline: >
+      Set renewal to successive 12-month terms with a 30-day notice period before
+      each renewal date, and confirm a clear right not to renew.
+
+  - id: of-price-uplift
+    title: Renewal price uplift
+    standard: >
+      Any price increase on renewal is capped — typically at the greater of CPI
+      or 5%.
+    acceptable: >
+      An uplift cap up to 7%, or a fixed pre-agreed uplift schedule.
+    escalate: >
+      Uncapped price increases on renewal, or uplift above 7%. Uncapped uplift is
+      an open-ended commercial commitment.
+    standard_redline: >
+      Add: "Fees for any renewal term shall not increase by more than the greater
+      of (a) the percentage increase in CPI over the prior term, or (b) five
+      percent (5%)."
+
+  - id: of-liability-cap
+    title: Limitation of liability
+    standard: >
+      Each party's aggregate liability is capped at the fees paid in the 12 months
+      preceding the claim, with the usual carve-outs (death/personal injury,
+      fraud, breach of confidentiality).
+    acceptable: >
+      A cap up to 2x the prior 12 months' fees, or a mutual super-cap on data-
+      protection breaches up to a fixed agreed sum.
+    escalate: >
+      Uncapped liability, a one-way cap that favours the customer, or a cap set as
+      a multiple greater than 2x annual fees. Any uncapped financial exposure must
+      go to a human.
+    standard_redline: >
+      Replace with a mutual cap: "the aggregate liability of each party shall not
+      exceed the total fees paid or payable in the twelve (12) months preceding
+      the event giving rise to the claim", retaining the standard carve-outs.
+    reference: >
+      The death / personal-injury carve-out is not a preference — it is law. Under
+      the Unfair Contract Terms Act 1977, s.2(1), liability for death or personal
+      injury resulting from negligence cannot be excluded or restricted by a
+      contract term. Any cap must preserve that carve-out.
+      https://www.legislation.gov.uk/ukpga/1977/50/section/2
+
+  - id: of-termination-convenience
+    title: Termination for convenience
+    standard: >
+      Neither party may terminate for convenience mid-term; termination is for
+      cause or at the end of the term.
+    acceptable: >
+      A customer right to terminate for convenience with at least 30 days' notice,
+      provided fees for the committed term remain payable.
+    escalate: >
+      A customer right to terminate for convenience with a refund of pre-paid
+      fees, or on short notice (under 30 days). This undermines committed revenue.
+    standard_redline: >
+      Remove the refund on convenience termination, or convert to: termination for
+      convenience permitted on 30 days' notice with no refund of pre-paid fees for
+      the committed term.
+
+  - id: of-data-protection
+    title: Data protection
+    standard: >
+      Incorporates our standard Data Processing Addendum (DPA) by reference where
+      personal data is processed.
+    acceptable: >
+      The customer's DPA, provided it is UK GDPR / EU GDPR compliant and does not
+      impose audit rights more onerous than once per year on reasonable notice.
+    escalate: >
+      No DPA where personal data is clearly processed, or a customer DPA with
+      unlimited/short-notice audit rights or non-standard breach-notification
+      windows (e.g. under 48 hours).
+    standard_redline: >
+      Incorporate our standard DPA by reference. If the customer DPA is used,
+      flag for a human to confirm GDPR compliance and reasonable audit rights.
+    reference: >
+      Where personal data is processed on a customer's behalf, a written
+      processor contract is mandatory under the UK GDPR (the retained Regulation
+      (EU) 2016/679), Article 28 — Art 28(3) lists the terms the contract must
+      contain — read with the Data Protection Act 2018. A missing DPA is a
+      compliance gap, not just a commercial one.
+      https://www.legislation.gov.uk/eur/2016/679 ·
+      https://www.legislation.gov.uk/ukpga/2018/12
+
+  - id: of-governing-law
+    title: Governing law and jurisdiction
+    standard: >
+      Governed by the laws of England and Wales, exclusive jurisdiction of the
+      courts of England and Wales.
+    acceptable: >
+      Scotland, Northern Ireland, Ireland, or a US state (commonly Delaware or
+      New York).
+    escalate: >
+      Any jurisdiction outside the above list.
+    standard_redline: >
+      Change governing law and jurisdiction to England and Wales; flag for a
+      human if the counterparty insists on an unlisted jurisdiction.

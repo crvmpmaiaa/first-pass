@@ -1,0 +1,16 @@
+{
+  "model": "claude-opus-4-8",
+  "contracts": 8,
+  "classification_accuracy": 1.0,
+  "escalation_precision": 1.0,
+  "escalation_recall": 1.0,
+  "escalation_f1": 1.0,
+  "escalations_true_positive": 12,
+  "escalations_false_positive": 0,
+  "escalations_false_negative": 0,
+  "triage_accuracy": 1.0,
+  "false_clears": [],
+  "false_alarms": [],
+  "over_escalated_acceptable": [],
+  "avg_seconds_per_contract": 27.7
+}

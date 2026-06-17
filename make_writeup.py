@@ -58,6 +58,7 @@ td.hot .n{{color:var(--purple)}}
 <h1 class="word">first pass<span class="dot">.</span></h1>
 <div class="sub">The AI first read on the contract queue.</div>
 <div class="meta">PortSwigger · AI Pioneer task &nbsp;·&nbsp; Jon Crump &nbsp;·&nbsp; June 2026</div>
+<div class="meta" style="margin-top:3px">Live demo: https://crvmpmaiaa.github.io/first-pass/ &nbsp;·&nbsp; Code: github.com/crvmpmaiaa/first-pass</div>
 
 <h2>The opportunity</h2>
 <p class="lead">You asked how AI could help your legal team clear its contract queue. So I built a working thing that does it, ran it, and measured whether it helps. The honest numbers are below — including where it falls down.</p>
@@ -76,7 +77,7 @@ td.hot .n{{color:var(--purple)}}
 <p>The playbook is the heart of it: plain-English YAML that says, for each clause, what's fine, what you'll accept without a lawyer, and what must escalate — plus the edit you'd normally propose. A lawyer can read and change it without touching code. <strong>The legal team owns the positions. The engine just applies them.</strong></p>
 <p>One distinction I was careful about: most positions are <em>commercial preference</em> — term length, payment terms, uplift caps — not law. A couple are anchored to actual legislation, and only those carry a citation the engine repeats in its rationale: the data-protection position to <strong>UK GDPR Article 28</strong> and the <strong>Data Protection Act 2018</strong>, the liability carve-out to the <strong>Unfair Contract Terms Act 1977, s.2(1)</strong> (you can't contract out of liability for death or personal injury from negligence). I verified each against legislation.gov.uk rather than citing from memory — wrong law is worse than no law.</p>
 <div class="callout"><strong>One design decision worth flagging.</strong> Step 4 — the gate that protects you — is plain code, not a model call. The model assesses each clause; a dead-simple rule does the deciding: if anything is marked <em>escalate</em>, a human sees it. I don't want the part that guards your risk to be the part that can hallucinate. The model advises. The rule decides.</div>
-<figure><img src="data:image/png;base64,{overview}"><figcaption>The offline demo (in the attached zip — opens with a double-click). Real engine output on the sample queue: triage, the clause-by-clause review, drafted redlines, and the escalate / auto-clear call.</figcaption></figure>
+<figure><img src="data:image/png;base64,{overview}"><figcaption>The demo — live at <strong>crvmpmaiaa.github.io/first-pass</strong> (or open demo/index.html from the repo; it runs offline). Real engine output on the sample queue: triage, the clause-by-clause review, drafted redlines, and the escalate / auto-clear call.</figcaption></figure>
 
 <h2 class="kicker">Does it actually help?</h2>
 <p>You said you're as interested in the evals as the build. So am I — a demo that looks clever proves nothing. I hand-labelled all eight sample contracts <em>before</em> running the engine: which clauses should reach a human, which are fine. Then I scored the engine against my own labels.</p>
@@ -112,7 +113,7 @@ td.hot .n{{color:var(--purple)}}
 <p>Week one: sit with whoever clears the queue, watch a real review, and turn six months of past redlines into a real playbook and a real gold set. Week two: point First Pass at your actual inbox, measure it against your actual decisions, tune the gate until the false-clear rate is something you'd sign off on, and hand the playbook over so it keeps running after I've gone.</p>
 <p>The build is the easy half. The handover is the point.</p>
 
-<div class="foot">Jon Crump &nbsp;·&nbsp; jack@maiaa.ai &nbsp;·&nbsp; The engine, playbooks, sample contracts, eval harness and offline demo are all in the attached zip. Model: {m['model']}. Synthetic contracts; fictional counterparties.</div>
+<div class="foot">Jon Crump &nbsp;·&nbsp; jack@maiaa.ai &nbsp;·&nbsp; The engine, playbooks, sample contracts, eval harness and demo are all in the repo: github.com/crvmpmaiaa/first-pass (live demo: crvmpmaiaa.github.io/first-pass). Model: {m['model']}. Synthetic contracts; fictional counterparties.</div>
 </body></html>"""
 
 (ROOT / "writeup.html").write_text(HTML)
